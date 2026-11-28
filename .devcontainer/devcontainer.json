@@ -1,0 +1,22 @@
+{
+  "name": "My Local AI",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
+  "forwardPorts": [5180, 11434],
+  "portsAttributes": {
+    "5180": {
+      "label": "Local AI Web App",
+      "onAutoForward": "openBrowser",
+      "visibility": "public"
+    },
+    "11434": {
+      "label": "Ollama",
+      "onAutoForward": "silent",
+      "visibility": "private"
+    }
+  },
+  "postCreateCommand": "bash .devcontainer/post-create.sh",
+  "postStartCommand": "bash .devcontainer/post-start.sh",
+  "remoteEnv": {
+    "OLLAMA_HOST": "127.0.0.1:11434"
+  }
+}

@@ -10,6 +10,18 @@
 
 ---
 
+## التشغيل على GitHub Codespaces
+
+افتح الريبو في Codespaces من:
+`Code` -> `Codespaces` -> `Create codespace on master`
+
+عند أول تشغيل، Codespaces يثبت Node وOllama ويحمل الموديلات ويشغّل التطبيق.
+عندما يظهر المنفذ `5180` كـ Local AI Web App، افتحه.
+
+التطبيق شغّال داخل Codespace، والملفات والذاكرة تبقى في مساحة الكودسبيس الخاصة بيك.
+
+---
+
 ## التشغيل (3 خطوات)
 
 ```powershell
