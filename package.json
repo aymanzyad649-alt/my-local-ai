@@ -1,0 +1,20 @@
+{
+  "name": "my-local-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "موديل محلي خاص بيك: شات بالعربي المصري + معرفة من ملفاتك + ذاكرة دائمة",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "index": "node src/index-docs.mjs",
+    "test": "node selftest.mjs",
+    "export-dataset": "node finetune/export-dataset.mjs"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "dependencies": {
+    "mammoth": "^1.8.0",
+    "unpdf": "^2.1.0"
+  }
+}
